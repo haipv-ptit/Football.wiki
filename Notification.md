@@ -20,6 +20,10 @@
 ||lineups|Đội hình ra sân|Lineups: [Body]|
 ||best_player|Cầu thủ xuất sắc nhất trận|Best player: [body]|
 ||other|Khác|[body]|
+|**match_kickoff**|||[body]|
+|**match_result**|||[body]|
+
+[Title]: Lấy từ phần title của notification nhận được.
 
 [body]: Lấy từ phần body của notification nhận được.
 ### Data Notification sample

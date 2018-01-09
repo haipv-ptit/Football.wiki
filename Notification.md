@@ -65,3 +65,13 @@ types: [
                     {parent_id: 'match_announce', id: "best_player", label: 'Cầu thủ xuất sắc trận'},
                     {parent_id: 'match_announce', id: "other", label: 'Khác'},
                 ],
+
+***
+### Notification cho tin tức
+Notification cho tin tức có dạng:
+`{language=vi, object_id=1, object_type=app, is_active=0, source=Bongda24h, id=5, type=news, title=Trước vòng 19 Premier League: Đại chiến top 4, created_at=1513846051, featured_image=http://football.webvi.vn/assets/media/burnley-star-chris-wood-640486.jpg, layout_type=2}`
+type: news: Notification cho Tin tức
+id: ID chi tiết của tin tức
+language: Ngôn ngữ (sau phục vụ cho việc setting ngôn ngữ hiển thị)
+title: Title hiển thị lên notification
+Khi click vào notification sẽ vào màn hình hiển thị chi tiết tin tức đó

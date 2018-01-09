@@ -1,3 +1,5 @@
+**_Notification được push ở chế độ Data Notification, dữ liệu lấy ở phần body._**
+
 ### Match Notification
 **Hiển thị**:
  _Title_: Tên trận đấu, ví dụ Manchester United - Everton. _Body_: Phụ thuộc vào subtype

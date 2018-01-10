@@ -1,4 +1,10 @@
-**_Notification được push ở chế độ Data Notification, dữ liệu lấy ở phần body._**
+## Điều kiện để nhận được Notification
+### Notification tin tức chung
+_App phải đăng ký device token, sử dụng api: register_device_token (Nếu người dùng đã đăng nhập thì truyền thêm user_id)_
+### Notification tin tức về đội bóng, các trận đấu mà đội bóng tham gia:
+_App phải follow team sử dụng api: device_follow_team_
+
+**_Notification được push ở chế độ Data Notification, dữ liệu lấy ở phần data._**
 
 ### Match Notification
 **Hiển thị**:

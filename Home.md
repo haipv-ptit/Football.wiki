@@ -1,1 +1,3 @@
-Welcome to the Football wiki!
+|Chức năng|Mô tả|Ghi chú|
+|---|---|---|
+|Ngôn ngữ|1. Static text: Sẽ thay đổi ngôn ngữ phụ thuộc vào cài đặt ngôn ngữ của thiết bị<br/>2. Dynamic text: Nội dung dữ liệu sẽ thay đổi theo ngôn ngữ được lấy từ server (VD: Tin tức tiếng Anh), trong App có setting ngôn ngữ, khi request thì thêm tham số ngôn ngữ vào.<br/> Chức năng 1 và 2 không liên quan gì đến nhau<br/>3. Notification: Notification chỉ push những tin tức theo ngôn ngữ đã được thiết lập trong phần Setting của App (chức năng 2)|

@@ -34,6 +34,24 @@ _App phải follow team sử dụng api: device_follow_team_
 [Title]: Lấy từ phần title của notification nhận được.
 
 [body]: Lấy từ phần body của notification nhận được.
+
+### Setting notification
+
+|key|value|String VN|String ENG|
+|---|---|---|---|
+|news|0,1|Tin tức|News|
+|start_match|0,1|Bắt đầu hiệp đấu|Start|
+|reminder|0,1|Nhắc nhở trước trận đấu|Reminder|
+|goal|0,1|Bàn thắng|Goals|
+|card|0,1|Thẻ phạt|Cards|
+|substitution|0,1|Thay người|Substitution|
+|injury|0,1|Chấn thương|Injury|
+|halftime|0,1|Kết thúc hiệp 1|Halftime|
+|finish|0,1|Kết thúc trận đấu|Finish|
+|lineups|0,1|Đội hình ra sân|Lineups|
+|best_player|0,1|Cầu thủ xuất sắc nhất trận|Best player|
+|language|0,1<br/>0: Tiếng Việt (`vi`)<br/>1: Tiếng Anh(`en`)<br/>Cài đặt để lấy tin tức và nhận tin nhắn theo ngôn ngữ|Ngôn ngữ|Language|
+
 ### Data Notification sample
 _Nhắc nhở thời gian trước trận đấu_
 `{sub_type=reminder, sofa_id=7663115, custom_data=[], object_id=1, app_id=1, object_type=match, body='30 min to start', type=match_announce, title='MU - Everton FA Cup'}`

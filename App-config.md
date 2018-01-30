@@ -1,0 +1,17 @@
+App config được lấy từ server, mỗi khi app khởi động các config nên được lấy trong Splash Screen, cache lại (để đảm bảo config luôn được cập nhật)
+
+App config được lấy thông qua app key = `manutd`
+
+|Key|Mô tả|Value ví dụ|
+|---|---|---|
+|app_id|ID của ứng dụng|1|
+|version_ios|phiên bản hiện tại của ios|1.0|
+|version_android|Phiên bản hiện tại của android|1.0|
+|default_team_id|Team ID|1|
+|default_team_sofa_id|Team ID cho api sofa|35|
+|default_season_league_id|ID cho mùa giải hiện tại|1|
+|category_match_id|Tin tức Trận đấu|2|
+|category_commentary_id|Tin tức bình luận|1|
+|category_transfer_id|Tin tức chuyển nhượng|3|
+|category_legend_id|Tin tức Huyền thoại|4|
+|category_backstage_id|Tin tức hậu trường|5|

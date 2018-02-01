@@ -1,6 +1,8 @@
 ## I. Topic
 |Chức năng|Cấu trúc|Mô tả|
 |---|---|---|
-|Nền tảng client|`platform_{platform_code}`||
-|Tin tức|`news_{objectType}_{objectId}`||
-|Ngôn ngữ|`language_{language_code}`||
+|Tin tức của ứng dụng|`news_app_{appId}`||
+|Tin tức của đội bóng|`news_team_{teamId}`||
+|Tin tức của trận đấu|`news_match_{matchId}`||
+|Ngôn ngữ|`language_{languageCode}`||
+|Trận đấu|`event_match_{matchId}`||

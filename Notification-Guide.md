@@ -17,4 +17,4 @@
 ## III. Format message from Server:
 |Chức năng|Notification|Data|
 |---|---|---|
-|Tin tức|`title`: Để trống<br/>`body`: Trường `title` của Tin tức<br/>`tag`: `news_{newsId}`||
+|Tin tức|`title`: Để trống<br/>`body`: Trường `title` của Tin tức<br/>`tag`: `news_{newsId}`|`id`: Id của tin tức<br/>`title`: Title của tin tức<br/>`type: news`<br/>`language`: Ngôn ngữ của tin tức|

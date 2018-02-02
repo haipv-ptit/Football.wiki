@@ -14,3 +14,7 @@
 |Tin tức của đội bóng theo ngôn ngữ|`news_team_{teamId} && language_{languageCode}`|`teamId`: Id của đội bóng, `languageCode`: Ngôn ngữ của tin tức|
 |Tin tức của trận đấu theo ngôn ngữ|`news_match_{matchId} && language_{languageCode}`|`matchId`: Id của trận đấu, `languageCode`: Ngôn ngữ của tin tức|
 |Sự kiện liên quan đến trận đấu|`event_match_{matchId} && event_type_{footballEventType}`|`matchId`: Id trận đấu, `footballEventType`: Mã loại sự kiện|
+## III. Format message from Server:
+|Chức năng|Notification|Data|
+|---|---|---|
+|Tin tức|`title`: Để trống<br/>`body`: Trường `title` của Tin tức<br/>`tag`: `news_{newsId}`||

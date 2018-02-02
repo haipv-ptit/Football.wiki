@@ -18,3 +18,4 @@
 |Chức năng|Notification|Data|
 |---|---|---|
 |Tin tức|`title`: Để trống<br/>`body`: Trường `title` của Tin tức<br/>`tag`: `news_{newsId}`|`id`: Id của tin tức<br/>`title`: Title của tin tức<br/>`type: news`<br/>`language`: Ngôn ngữ của tin tức|
+|Trận đấu|`title`: Home team vs Away team<br/>`body`: Body text<br/>`tag`: `match_{matchId}`|`id`: Id trận đấu<br/>`sofa_id`: Id sofa của trận đấu<br/>`type: match`<br/>`title`: Home team vs Away team<br/>`body`: body text<br/>`sub_type`: Football event type|

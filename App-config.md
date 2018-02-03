@@ -15,3 +15,4 @@ App config được lấy thông qua app key = `manutd`
 |category_transfer_id|Tin tức chuyển nhượng|3|
 |category_legend_id|Tin tức Huyền thoại|4|
 |category_backstage_id|Tin tức hậu trường|5|
+|category_event_id|Sự kiện hiển thị trên banner topic|6|

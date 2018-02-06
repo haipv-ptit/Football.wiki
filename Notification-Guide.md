@@ -17,7 +17,7 @@
 ## III. Format message from Server:
 |Chức năng|Notification|Data|
 |---|---|---|
-|Tin tức|`title`: Để trống<br/>`body`: Trường `title` của Tin tức<br/>`tag`: `news_{newsId}`|`id`: Id của tin tức<br/>`title`: Title của tin tức<br/>`type: news`<br/>`language`: Ngôn ngữ của tin tức|
+|Tin tức|`title`: Để trống<br/>`body`: Trường `title` của Tin tức<br/>`tag`: `news_{newsId}`|`id`: Id của tin tức<br/>`title`: Title của tin tức<br/>`type: news`<br/>`language`: Ngôn ngữ của tin tức<br/>`news_type`: news  hay video<br/>`object_type`, `object_id`: objectType, objectId của tin tức|
 |Trận đấu|`title`: Home team vs Away team<br/>`body`: Body text<br/>`tag`: `match_{matchId}`|`id`: Id trận đấu<br/>`sofa_id`: Id sofa của trận đấu<br/>`type: match`<br/>`title`: Home team vs Away team<br/>`body`: body text<br/>`sub_type`: Football event type|
 ## IV. Đăng ký, hủy đăng ký nhận tin ở Client
 Client app (iOs, Android) đăng ký/ hủy đăng ký nhận tin thông qua subcrible/unsubrible Topic<br/>

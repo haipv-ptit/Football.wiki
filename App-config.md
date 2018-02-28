@@ -10,10 +10,10 @@ App config được lấy thông qua app key = `manutd`
 |default_team_id|Team ID|1|
 |default_team_sofa_id|Team ID cho api sofa|35|
 |default_season_league_id|ID cho mùa giải hiện tại|1|
-|category_match_id|Tin tức Trận đấu|2|
-|category_commentary_id|Tin tức bình luận|1|
-|category_transfer_id|Tin tức chuyển nhượng|3|
-|category_legend_id|Tin tức Huyền thoại|4|
-|category_backstage_id|Tin tức hậu trường|5|
+|category_tab1_id (category_match_id)|Tin tức Trận đấu|2|
+|category_tab2_id (category_commentary_id)|Tin tức bình luận|1|
+|category_tab3_id (category_transfer_id)|Tin tức chuyển nhượng|3|
+|category_tab4_id (category_legend_id)|Tin tức Huyền thoại|4|
+|category_tab5_id (category_backstage_id)|Tin tức hậu trường|5|
 |category_event_id|Sự kiện hiển thị trên banner topic|6|
 |policy_url|Link hiển thị thông tin điều khoản và chính sách||

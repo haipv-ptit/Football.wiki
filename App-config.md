@@ -20,7 +20,11 @@ App config được lấy thông qua app key = `manutd`
 ### Quảng cáo
 |Key|Mô tả|Value ví dụ|
 |---|---|---|
-|ios_fb_ads_1|ios_manutd_list_news_feed|192934784628yyy_200673460521xxx|
-|ios_fb_ads_2|ios_manutd_match_detail|192934784628yyy_193024207953xxx|
-|ios_admob_1|Man Utd News Banner|ca-app-pub-7153163701180xxx/1658362xxx|
-|ios_admob_2|Man Utd News Interester|ca-app-pub-7153163701180xxx/7225496xxx|
+|ios_fb_ads_1|ios_manutd_list_news_feed|19293478462xxxx_20067346052xxxx|
+|ios_fb_ads_2|ios_manutd_match_detail|19293478462xxxx_19302420795xxxx|
+|ios_admob_1|Man Utd News Banner|ca-app-pub-715316370118xxxx/165836xxxx|
+|ios_admob_2|Man Utd News Interester|ca-app-pub-715316370118xxxx/722549xxxx|
+|android_fb_ads_1|list_news_feed|19293478462xxxx_19293743462xxxx|
+|android_fb_ads_2|match detail|19293478462xxxx_19293828796xxxx|
+|android_admob_1|Man Utd News Banner|ca-app-pub-715316370118xxxx/805667xxxx|
+|android_admob_2|Man Utd News Inter|ca-app-pub-715316370118xxxx/714560xxxx|

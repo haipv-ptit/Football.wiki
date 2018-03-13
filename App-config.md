@@ -17,3 +17,10 @@ App config được lấy thông qua app key = `manutd`
 |category_tab5_id (category_backstage_id)|Tin tức hậu trường|5|
 |category_event_id|Sự kiện hiển thị trên banner topic|6|
 |policy_url|Link hiển thị thông tin điều khoản và chính sách||
+### Quảng cáo
+|Key|Mô tả|Value ví dụ|
+|---|---|---|
+|ios_fb_ads_1|ios_manutd_list_news_feed|192934784628yyy_200673460521xxx|
+|ios_fb_ads_2|ios_manutd_match_detail|192934784628yyy_193024207953xxx|
+|ios_admob_1|Man Utd News Banner|ca-app-pub-7153163701180xxx/1658362xxx|
+|ios_admob_2|Man Utd News Interester|ca-app-pub-7153163701180xxx/7225496xxx|
